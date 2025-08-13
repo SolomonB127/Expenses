@@ -29,7 +29,7 @@
 
 ## Demo Video
 
-▶️ [Watch Demo on Appetize.io](https://appetize.io/app/demo-link)
+▶️ [Watch Demo on Appetize.io](https://appetize.io/app/b_yqi5ep7jpgf7cjvvzqof2nea6a)
 
 ## Getting Started
 
